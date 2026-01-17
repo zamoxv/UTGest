@@ -10,22 +10,16 @@
     <h1>Gestos de tareas</h1>
 
     <form id="task-form">
-        <input 
-            type="text"
-            id="task-title"
-            placeholder="Nueva tarea"
-            required>
-
-        <input 
-            type="number" 
-            id="task-user"
-            placeholder="User ID"
-            required>
-
+        <input type="text" id="task-title" placeholder="Nueva tarea" required>
+        <input type="number" id="task-user" placeholder="User ID" required>
         <button type="submit">Agregar</button>
     </form>
 
+    <p id="status"></p>
+    <p id="error" style="color: red;"></p>
+
     <ul id="task-list"></ul>
+    
     <script src="script.js"></script>
 </body>
 </html>
